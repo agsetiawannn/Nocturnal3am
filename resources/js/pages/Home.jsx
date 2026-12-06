@@ -341,9 +341,9 @@ function Home() {
                         }}
                     >
                         <picture className="block w-full">
-                            <source media="(max-width: 767px)" srcSet="/img/clientm.webp?v=4" />
+                            <source media="(max-width: 767px)" srcSet="/img/client_wrap_mobile_4x.webp" />
                             <img
-                                src="/img/full%20client.webp?v=4"
+                                src="/img/client_wrap_4x.webp"
                                 alt="Our Clients"
                                 className="w-full h-auto block"
                                 style={{ width: '100%', height: 'auto', display: 'block' }}
